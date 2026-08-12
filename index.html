@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Rizky Prawiro — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- INTRO ANIMATION -->
+    <div class="intro" id="intro">
+        <div class="intro-text">
+            <span class="intro-hello">Hello</span>
+            <span class="intro-everyone">everyone<span class="intro-dot">!</span></span>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">IM WIRO<span class="logo-dot">!</span></div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Beranda</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#service">Service</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            </button>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <!-- Abstract Flowing Lines SVG -->
+        <svg class="hero-lines" viewBox="0 0 1200 800" preserveAspectRatio="none">
+            <path d="M-100,200 Q300,100 600,300 T1300,250" />
+            <path d="M-100,400 Q400,300 700,500 T1300,450" />
+            <path d="M-100,600 Q350,500 650,700 T1300,650" />
+        </svg>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Saya <span class="gradient-text">Muhammad<br>Rizky Prawiro</span></h1>
+            <p class="hero-role">Web Developer Junior</p>
+            <p class="hero-desc">Saya membangun pengalaman web yang modern, cepat, dan mudah digunakan — dengan fokus pada desain clean dan kode yang rapi.</p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Tentang Saya</a>
+                <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="nametag" id="nametag">
+                <div class="nametag-string"></div>
+                <div class="nametag-pin"></div>
+                <div class="nametag-card">
+                    <div class="nametag-photo">
+                        <img src="images/wiro port.jpeg" alt="Profile">
+                    </div>
+                    <h3>M. Rizky Prawiro</h3>
+                    <p>Web Developer Junior</p>
+                    <div class="nametag-id">wiro</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="section-header">
+            <span class="section-tag">Tentang Saya</span>
+            <h2>Kenal gue lebih dekat!</h2>
+        </div>
+        <div class="about-wrapper">
+            <div class="about-info">
+                <h3>Biasa dipanggil wiro!</h3>
+                <p>Saya Muhammad Rizky Prawiro, biasa dipanggil wiro!. lulusan pengembangan perangkat lunak dan gim. Seorang web developer junior yang berfokus pada pembuatan antarmuka web yang elegan dan fungsional. Saya senang mengubah ide menjadi produk digital yang nyata.</p>
+                <p>Dengan pengalaman membangun berbagai website modern, saya selalu mengutamakan performa, aksesibilitas, dan estetika dalam setiap proyek.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h4>10+</h4>
+                        <p>Proyek Selesai</p>
+                    </div>
+                    <div class="stat">
+                        <h4>3+</h4>
+                        <p>Tahun Pengalaman</p>
+                    </div>
+                    <div class="stat">
+                        <h4>10+</h4>
+                        <p>Klien Puas</p>
+                    </div>
+                </div>
+                <a href="https://drive.google.com/file/d/11dxCjHsqF_u3MvbAwFvqfziZzVPxKlf8/view?usp=drivesdk" target="_blank" class="btn btn-primary">Download CV</a>
+            </div>
+            <div class="about-image">
+                <div class="about-photo-frame">
+                    <img src="images/wiro about.jpeg" alt="About">
+                    <div class="about-decoration"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICE -->
+    <section id="service" class="section">
+        <div class="section-header">
+            <span class="section-tag">Keahlian</span>
+            <h2>Yang saya kuasai</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                </div>
+                <h3>Front-End Development</h3>
+                <p>Membangun antarmuka web modern menggunakan HTML5, CSS3, dan JavaScript dengan performa tinggi serta responsif di semua perangkat.</p>
+                <ul class="service-list">
+                    <li>✓ Membuat tampilan website</li>
+                    <li>✓ Responsive Design</li>
+                    <li>✓ Performance Optimization</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 7h10"/><path d="M7 12h10"/><path d="M7 17h10"/></svg>
+                </div>
+                <h3>Back-End Development</h3>
+                <p>Membuat fitur website sederhana menggunakan PHP untuk mengolah data dan menjalankan fungsi di sisi server.</p>
+                <ul class="service-list">
+                    <li>✓ PHP</li>
+                    <li>✓ Sistem CRUD</li>
+                    <li>✓ Session & Login Dasar</li>
+                </ul>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5V19A9 3 0 0 0 21 19V5"/><path d="M3 12A9 3 0 0 0 21 12"/></svg>
+                </div>
+                <h3>Database</h3>
+                <p>Mengelola data website menggunakan MySQL agar data dapat disimpan dan digunakan dengan baik.</p>
+                <ul class="service-list">
+                    <li>✓ Merancang struktur tabel sesuai kebutuhan</li>
+                    <li>✓ Mengelola dan mengolah data menggunakan SQL</li>
+                    <li>✓ Mengelola relasi antar tabel</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+        <div class="section-header">
+            <span class="section-tag">Portofolio</span>
+            <h2>Proyek Terbaru</h2>
+        </div>
+        <div class="portfolio-grid">
+            <a href="https://stmikjabar.site.je" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/stmikjabar.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Sistem Penilaian Mahasiswa</h3>
+                    <p>Aplikasi web untuk mengelola data mahasiswa dan nilai secara terstruktur menggunakan database.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+            <a href="http://lolysteamsukarame.ct.ws" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/lolysteam.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Motorcycle Wash Booking System</h3>
+                    <p>Aplikasi web untuk mengelola pemesanan layanan cuci motor, mulai dari data pelanggan, pilihan layanan, hingga jadwal booking dengan dukungan database.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+            <a href="https://jurnalpklsmk.gt.tc" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/jurnalpkl.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Sistem Monitoring PKL Siswa</h3>
+                    <p>Aplikasi web untuk membantu siswa dan pihak sekolah dalam memantau kegiatan PKL, mulai dari absensi berbasis lokasi, pencatatan jurnal harian, hingga informasi guru pembimbing dan DUDI.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+            <a href="https://parkinproductionjaya.netlify.app" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/parkin.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Business Website</h3>
+                    <p>Website bisnis yang dirancang untuk memperkenalkan brand, layanan, dan informasi bisnis secara profesional dan mudah dipahami.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+            <a href="https://glorycaffe-website.netlify.app/" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/glorycaffe.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Glory Caffe — Coffee Shop Website</h3>
+                    <p>Website untuk Glory Caffe yang menampilkan informasi café, menu, suasana, dan kontak dengan tampilan yang modern dan nyaman.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+            <a href="https://sejarahgrup6.netlify.app" class="portfolio-card" target="_blank">
+                <div class="portfolio-image" style="background-image: url('images/webkerkom.png');"></div>
+                <div class="portfolio-info">
+                    <h3>Perlawanan Rakyat Indonesia — Website Sejarah</h3>
+                    <p>Mengenal kembali berbagai perjuangan rakyat Indonesia dalam melawan pendudukan Jepang di berbagai daerah.</p>
+                    <span class="portfolio-link">Lihat Proyek →</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="section-header">
+            <span class="section-tag">Kontak</span>
+            <h2>Hubungi Saya</h2>
+        </div>
+        <div class="contact-wrapper">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Nama Lengkap</label>
+                    <input type="text" id="name" name="name" placeholder="" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Pesan</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Ada pertanyaan atau proyek?</h3>
+                <p>Punya ide project atau lagi butuh temen buat ngulik sesuatu? Gas kontak gue. Mau bahas teknologi, project, atau sekadar ngobrol juga boleh banget</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        </div>
+                        <div>
+                            <small>Email</small>
+                            <a href="mailto:rizkyprawiro06@gmail.com">rizkyprawiro06@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/muhammad-rizky-prawiro-5070b9420?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg>
+                    </a>
+                    <a href="https://www.instagram.com/wirodotkom?igsh=eW15N2p4Nm5rY21w" target="_blank" class="social-link" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 wiroportfolio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+    emailjs.init("ER8ifMGpVGgqp98EL");
+    </script>
+</body>
+</html>
